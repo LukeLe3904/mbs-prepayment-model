@@ -1,0 +1,6 @@
+numpy
+pandas
+numpy-financial
+scipy
+statsmodels
+matplotlib
